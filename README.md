@@ -19,3 +19,11 @@ python -m unittest discover -s tests -v
 ```
 
 The tests build a temporary dataset layout and check the counts and error behavior.
+
+## Run and test in PyCharm
+
+1. Open the repository root as the project. Search **Settings** for **Python Interpreter** and select an installed Python 3 interpreter or create a local virtual environment using it. The audit and tests use the standard library.
+2. Select **Audit Tile Dataset** in the Run menu and click **Run**. At the prompt, paste the full path to the folder containing `train/` and `test/`. Paste the path without surrounding quotes.
+3. Select **Run All Tests** to run everything under `tests/`. To run a single test or class, open its file and click the run icon next to its definition. To add more tests, create `test_*.py` files under `tests/` with `unittest.TestCase` classes and `test_*` methods.
+
+The shared run configurations live in `.run/`. PyCharm stores your interpreter and workspace settings locally.

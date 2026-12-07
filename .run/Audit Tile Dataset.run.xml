@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Audit Tile Dataset" type="PythonConfigurationType" factoryName="Python">
+    <envs>
+      <env name="PYTHONUTF8" value="1" />
+    </envs>
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="SCRIPT_NAME" value="tile_defect_detection.audit" />
+    <option name="PARAMETERS" value="--data-dir &quot;$Prompt$&quot;" />
+    <option name="MODULE_MODE" value="true" />
+    <method v="2" />
+  </configuration>
+</component>
