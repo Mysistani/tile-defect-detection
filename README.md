@@ -15,3 +15,4 @@ Compared three regularization variants of MLP-3 using StandardScaler and a fixed
 
 Completed Phase 4 by training three CNN architectures on grayscale tile images, applying augmentation only to training samples, and reporting loss curves, confusion matrices, parameter counts, training times, and test metrics on the fixed split.
 
+Extended the Phase 4 CNN ablation to compare batch normalization after convolutions 2, 4, and 5 versus after all five convolutions, with and without dropout.
