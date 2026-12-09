@@ -1,0 +1,2 @@
+model,mean_iou,mean_dice,normal_fdr_image,normal_fdr_pixel,train_time
+U-Net,0.054,0.0939,1.0,0.002347,34.19
