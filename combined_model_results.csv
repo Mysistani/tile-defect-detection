@@ -1,2 +1,2 @@
-model,accuracy,precision,recall,f1_score,train_time
+model,accuracy,precision,recall,f1,train_time
 Combined Model,0.9,0.8125,0.7647,0.7879,42.3

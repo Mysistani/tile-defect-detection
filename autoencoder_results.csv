@@ -1,2 +1,2 @@
 model,accuracy,precision,recall,f1_score,threshold,train_time
-Autoencoder,0.7143,0.0,0.0,0.0,0.008964,19.13
+Autoencoder,0.7143,0.0,0.0,0.0,0.008964,17.41
