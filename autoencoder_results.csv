@@ -1,2 +1,2 @@
-model,accuracy,precision,recall,f1_score,threshold,train_time
-Autoencoder,0.7143,0.0,0.0,0.0,0.008964,17.41
+model,accuracy,precision,recall,f1_score,roc_auc,threshold,train_time
+Autoencoder,0.7,0.0,0.0,0.0,0.2297,0.011754,108.64

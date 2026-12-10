@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,params,train_time
+CNN-2-BN5,0.9571,0.9375,0.8824,0.9091,148449,288.22

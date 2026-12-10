@@ -1,2 +1,2 @@
-model,accuracy,precision,recall,f1,train_time
-MobileNetV2,0.9571,0.9375,0.8824,0.9091,26.05
+model,accuracy,precision,recall,f1_score,train_time,total_params,trainable_params
+MobileNetV2,0.9429,0.8421,0.9412,0.8889,16.1,2340033,82049
